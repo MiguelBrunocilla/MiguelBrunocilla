@@ -9,7 +9,7 @@ Trabalho com meio ambiente na prática: sou estagiário na Secretaria de Meio Am
 | Projeto | Ferramentas | Resumo |
 |---|---|---|
 | [Áreas contaminadas na Baixada Santista](https://github.com/MiguelBrunocilla/areas-contaminadas-baixada-santista) | QGIS | Análise espacial das 233 áreas contaminadas da CETESB em Santos, Cubatão, Guarujá e São Vicente e da proximidade com rios, canais e manguezais |
-| Dashboard de monitoramento ESG | Power BI | Painel de indicadores de carbono, água e resíduos *(em breve)* |
+| [Centro de Comando ESG Global](https://github.com/MiguelBrunocilla/dashboard-esg-power-bi) | Power BI | Dashboard de emissões, água e resíduos de uma empresa fictícia com 10 unidades, comparando cada indicador com metas anuais |
 | Sistema individual de tratamento de esgoto | AutoCAD | Dimensionamento e desenho de tanque séptico, filtro anaeróbio e sumidouro pela NBR 17076 *(em breve)* |
 
 ### Ferramentas
