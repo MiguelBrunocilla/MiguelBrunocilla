@@ -1,16 +1,21 @@
-## Hi there 👋
+## Olá, eu sou o Miguel 👋
 
-<!--
-**MiguelBrunocilla/MiguelBrunocilla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de **Ciência e Tecnologia do Mar na UNIFESP Baixada Santista** (conclusão em 2027) e pretendo seguir para Engenharia Ambiental a partir de 2028. Moro em Santos-SP.
 
-Here are some ideas to get you started:
+Trabalho com meio ambiente na prática: sou estagiário na Secretaria de Meio Ambiente de Santos, analiso propostas técnicas na Salt Engenharia e Meio Ambiente e já atuei em amostragem de água e sedimentos. Aqui no GitHub eu guardo os projetos que faço para praticar geoprocessamento, análise de dados e desenho técnico.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projetos
+
+| Projeto | Ferramentas | Resumo |
+|---|---|---|
+| [Áreas contaminadas na Baixada Santista](https://github.com/MiguelBrunocilla/areas-contaminadas-baixada-santista) | QGIS | Análise espacial das 233 áreas contaminadas da CETESB em Santos, Cubatão, Guarujá e São Vicente e da proximidade com rios, canais e manguezais |
+| Dashboard de monitoramento ESG | Power BI | Painel de indicadores de carbono, água e resíduos *(em breve)* |
+| Sistema individual de tratamento de esgoto | AutoCAD | Dimensionamento e desenho de tanque séptico, filtro anaeróbio e sumidouro pela NBR 17076 *(em breve)* |
+
+### Ferramentas
+
+QGIS · Power BI · Excel · AutoCAD · Arduino
+
+### Contato
+
+[LinkedIn](https://www.linkedin.com/in/miguelbrunocilla/)
